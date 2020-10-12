@@ -1,1 +1,1 @@
-Welcome to the eightshift-forms wiki!
+Welcome to the eightshift-forms wiki! You can find Table of Contents in the sidebar.
